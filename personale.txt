@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Version: 202610080911
+! Version: 202612271026
 ! Title: ABP Personale
-! Last modified: 08 Oct 2026 09:11 UTC
+! Last modified: 27 Dec 2026 10:26 UTC
 ! Expires: 12 hours (frequenza di aggiornamento)
 ! Homepage: https://github.com/ffPjrZUGXfcxuAj/adblock_filter/blob/main/personale.txt
 ! Licenza: https://motostorie.blog
@@ -12,12 +12,15 @@
 ! nel forum: (https://forum.motostorie.blog/t/sviluppo/)
 ! dona: (https://buy.stripe.com/dR6bIV35m6kC4UM4gj).
 !
-!----------------Regole generali per le pubblicità da bloccare----------------!
+!----------------Eccezioni: siti consentiti----------------!
 ! *** personale/personale.txt ***
 @@||motostorie.blog^$document
+@@||radiomotostorie.it^$document
 @@||telefonino.blog^$document
 @@||pallacanestropiovese.it^$document
 @@||ispazio.net^$document
+!
+!----------------Eccezioni: solo regole generiche di nascondimento----------------!
 @@||windowsblogitalia.com^$generichide
 @@||iphoneitalia.com^$generichide
 @@||repubblica.it^$generichide
