@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Version: 202612271026
+! Version: 202612271031
 ! Title: ABP Personale
-! Last modified: 27 Dec 2026 10:26 UTC
+! Last modified: 27 Dec 2026 10:31 UTC
 ! Expires: 12 hours (frequenza di aggiornamento)
 ! Homepage: https://github.com/ffPjrZUGXfcxuAj/adblock_filter/blob/main/personale.txt
 ! Licenza: https://motostorie.blog
