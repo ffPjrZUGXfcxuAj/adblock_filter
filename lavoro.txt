@@ -1,25 +1,19 @@
 [Adblock Plus 2.0]
-! Version: 202612271031
+! Version: 202612271033
 ! Title: ABP Lavoro by Thomas
-! Last modified: 27 Dec 2026 10:31 UTC
+! Last modified: 27 Dec 2026 10:33 UTC
 ! Expires: 12 hours (frequenza di aggiornamento)
 ! Homepage: https://github.com/ffPjrZUGXfcxuAj/adblock_filter/blob/main/lavoro.txt
 ! License: https://motostorie.blog
 !
-! Lavoro - Lista di Lavoro
+! Lavoro - Lista di Lavoro (da usare insieme a Comune)
 !
 ! Per favore segnala problemi o pubblicità non bloccate
 ! nel forum: (https://forum.motostorie.blog/t/sviluppo/)
 ! Dona: (https://buy.stripe.com/dR6bIV35m6kC4UM4gj).
 !
-!----------------Eccezioni: siti consentiti----------------!
-! *** lavoro/lavoro.txt ***
-@@||motostorie.blog^$document
-@@||radiomotostorie.it^$document
-@@||telefonino.blog^$document
-@@||pallacanestropiovese.it^$document
-!
 !----------------Eccezioni: pannelli Aruba----------------!
+! *** lavoro/lavoro.txt ***
 @@||serving-sys.com^$script,image,xmlhttprequest,domain=managehosting.aruba.it|admin.aruba.it
 @@||adform.net^$domain=managehosting.aruba.it|admin.aruba.it
 @@||w.usabilla.com^$script,domain=managehosting.aruba.it|admin.aruba.it
