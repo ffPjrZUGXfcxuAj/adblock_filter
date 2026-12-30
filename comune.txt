@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Version: 202612271033
+! Version: 202612301510
 ! Title: ABP Comune
-! Last modified: 27 Dec 2026 10:33 UTC
+! Last modified: 30 Dec 2026 15:10 UTC
 ! Expires: 12 hours (frequenza di aggiornamento)
 ! Homepage: https://github.com/ffPjrZUGXfcxuAj/adblock_filter/blob/main/comune.txt
 ! License: https://motostorie.blog
@@ -18,3 +18,5 @@
 @@||radiomotostorie.it^$document
 @@||telefonino.blog^$document
 @@||pallacanestropiovese.it^$document
+! Per uBlock Origin Lite (che non applica $document a tutto il sito)
+@@*$domain=motostorie.blog|radiomotostorie.it|telefonino.blog|pallacanestropiovese.it
